@@ -1,0 +1,61 @@
+{
+  "id": "f_sample_google_style",
+  "title": "Sample Quiz (v3)",
+  "description": "This form demonstrates multiple question types.",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "short-text",
+      "text": "Your name",
+      "required": true
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "text": "What is 2+2?",
+      "required": true,
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "checkboxes",
+      "text": "Select fruits you like",
+      "required": false,
+      "options": [
+        "Apple",
+        "Banana",
+        "Orange",
+        "Mango"
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "paragraph",
+      "text": "Tell us about yourself",
+      "required": false
+    },
+    {
+      "id": "q5",
+      "type": "dropdown",
+      "text": "Choose your country",
+      "required": false,
+      "options": [
+        "India",
+        "USA",
+        "UK",
+        "Other"
+      ]
+    },
+    {
+      "id": "q6",
+      "type": "date",
+      "text": "Select birthdate",
+      "required": false
+    }
+  ]
+}

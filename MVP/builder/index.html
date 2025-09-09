@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Form Builder - MCQ Focus</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+<div class="container mx-auto p-6">
+  <div class="bg-white p-6 rounded shadow">
+    <div class="flex items-center justify-between mb-4">
+      <h1 class="text-2xl font-bold">Create Form (MCQ)</h1>
+      <a class="text-sm text-blue-600" href="history.html">View History</a>
+    </div>
+
+    <label class="block mb-2">Form Title</label>
+    <input id="form-title" class="w-full p-2 border rounded mb-4" placeholder="Enter form title">
+
+    <label class="block mb-2">Form Description</label>
+    <textarea id="form-desc" class="w-full p-2 border rounded mb-4" placeholder="Short description (optional)"></textarea>
+
+    <div id="questions"></div>
+
+    <div class="flex space-x-2 mt-4">
+      <button id="add-question" class="px-4 py-2 bg-blue-600 text-white rounded">Add Question</button>
+      <button id="save-form" class="px-4 py-2 bg-green-600 text-white rounded">Save Form</button>
+      <span id="status" class="ml-4 text-sm"></span>
+    </div>
+  </div>
+</div>
+
+<script src="builder.js"></script>
+</body>
+</html>
